@@ -1,0 +1,26 @@
+import { useState } from "react";
+import "./App.css";
+
+function App() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <>
+      <h1>VCounter App</h1>
+
+      {/* Show the counter here */}
+      <p>Current Count: {count}</p>
+
+      {/* Increment button */}
+      <button onClick={() => setCount(count + 1)}>Increment</button>
+
+      {/* Decrement button */}
+      <button onClick={() => setCount(count - 1)}>Decrement</button>
+
+      {/* Reset button */}
+      <button onClick={() => setCount(0)}>Reset</button>
+    </>
+  );
+}
+
+export default App;
