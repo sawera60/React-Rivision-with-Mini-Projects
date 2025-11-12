@@ -6,7 +6,7 @@ function App() {
   const [count, setCount] = useState(0)   // passing number as initial value
   const [allValues, setAllValues]= useState({firstname:"sawera", lastname: "sajid"}) //passing array as initial value in usestate
   const handleClick=()=>{
-  setAllValues({...allValues, lastname: "shoaib"})  //we make a copy using spread operator
+  setAllValues({...allValues, lastname: "shoaib"})  //we make a copy using spread operator and we sayin purani value mny rkhni hai or sth hi lastname ki value update kr deni ha 
   }
  
   return (
